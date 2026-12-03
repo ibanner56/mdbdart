@@ -3,17 +3,17 @@
 import 'dart:convert';
 import 'dart:typed_data';
 
-import 'package:mdbdart/src/data/bigint.dart';
-import 'package:mdbdart/src/data/binary.dart';
-import 'package:mdbdart/src/data/byte.dart';
-import 'package:mdbdart/src/data/datetime.dart';
-import 'package:mdbdart/src/data/datetimextended.dart';
-import 'package:mdbdart/src/data/double.dart';
-import 'package:mdbdart/src/data/float.dart';
-import 'package:mdbdart/src/data/integer.dart';
-import 'package:mdbdart/src/data/long.dart';
-import 'package:mdbdart/src/data/repid.dart';
-import 'package:mdbdart/src/errors.dart';
+import 'package:mdb_reader/src/data/bigint.dart';
+import 'package:mdb_reader/src/data/binary.dart';
+import 'package:mdb_reader/src/data/byte.dart';
+import 'package:mdb_reader/src/data/datetime.dart';
+import 'package:mdb_reader/src/data/datetimextended.dart';
+import 'package:mdb_reader/src/data/double.dart';
+import 'package:mdb_reader/src/data/float.dart';
+import 'package:mdb_reader/src/data/integer.dart';
+import 'package:mdb_reader/src/data/long.dart';
+import 'package:mdb_reader/src/data/repid.dart';
+import 'package:mdb_reader/src/errors.dart';
 import 'package:test/test.dart';
 
 ByteData bytes(int length) => ByteData(length);

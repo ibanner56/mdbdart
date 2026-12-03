@@ -3,7 +3,7 @@
 @TestOn('vm')
 library;
 
-import 'package:mdbdart/mdbdart.dart';
+import 'package:mdb_reader/mdb_reader.dart';
 import 'package:test/test.dart';
 
 import 'helpers.dart';

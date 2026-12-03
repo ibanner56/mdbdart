@@ -2,7 +2,7 @@
 
 import 'dart:typed_data';
 
-import 'package:mdbdart/src/data/currency.dart';
+import 'package:mdb_reader/src/data/currency.dart';
 import 'package:test/test.dart';
 
 /// Little-endian two's-complement bytes of [value], computed with BigInt so

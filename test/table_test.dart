@@ -5,9 +5,9 @@ library;
 
 import 'dart:typed_data';
 
-import 'package:mdbdart/mdbdart.dart';
-import 'package:mdbdart/src/database.dart';
-import 'package:mdbdart/src/table.dart' as internal;
+import 'package:mdb_reader/mdb_reader.dart';
+import 'package:mdb_reader/src/database.dart';
+import 'package:mdb_reader/src/table.dart' as internal;
 import 'package:test/test.dart';
 
 import 'helpers.dart';

@@ -1,4 +1,6 @@
-# mdbdart
+# mdb_reader
+
+_Developed in the [`mdbdart`](https://github.com/ibanner56/mdbdart) repository. `mdbdart` is the project's working name, used in its licence documents; the published package is `mdb_reader`._
 
 A pure-Dart, read-only reader for Microsoft Access databases (`.mdb` and
 `.accdb`). It needs no Microsoft software, ODBC driver or native code, has no
@@ -6,7 +8,7 @@ runtime dependencies, and its core library does not import `dart:io`, so it
 can be used from Flutter apps and on the web. The tests run on the Dart VM and
 in Chrome.
 
-mdbdart is a port of [mdb-reader](https://github.com/andipaetzold/mdb-reader)
+mdb_reader is a port of [mdb-reader](https://github.com/andipaetzold/mdb-reader)
 by Andi Pätzold (MIT). See [Attribution](#attribution).
 
 ## Supported files
@@ -32,14 +34,14 @@ password without encoding does not encrypt the data, so such files can be
 read, and `getPassword()` returns the password. (A Jet 3 file with a password
 is not covered by tests.)
 
-mdbdart only reads databases; it cannot write them.
+mdb_reader only reads databases; it cannot write them.
 
 ## Usage
 
 ```dart
 import 'dart:typed_data';
 
-import 'package:mdbdart/mdbdart.dart';
+import 'package:mdb_reader/mdb_reader.dart';
 
 void printTables(Uint8List bytes) {
   final reader = MdbReader(bytes);
@@ -55,9 +57,9 @@ void printTables(Uint8List bytes) {
 }
 ```
 
-On platforms with `dart:io`, `package:mdbdart/io.dart` adds `openMdbFile` and
+On platforms with `dart:io`, `package:mdb_reader/io.dart` adds `openMdbFile` and
 `openMdbFileSync`, which read the file and return an `MdbReader`. See
-[`example/`](example/mdbdart_example.dart).
+[`example/`](example/mdb_reader_example.dart).
 
 `getTableNames()` lists user tables. Pass `systemTables: true` to include
 system tables (`MSys*`) or `linkedTables: true` to include linked tables.
@@ -84,13 +86,13 @@ name. Null values are `null`.
 Currency and numeric values are decimal strings such as `"3.5000"`, so no
 precision is lost. Big integers are `BigInt` so they are exact on the web too.
 
-Date/time values are stored without a time zone. mdbdart returns them as UTC
+Date/time values are stored without a time zone. mdb_reader returns them as UTC
 `DateTime`s whose fields are the stored wall-clock time; do not convert them
 with `toLocal()` unless you know the database stored UTC.
 
 ### Errors
 
-Every exception mdbdart throws is an `MdbException`:
+Every exception mdb_reader throws is an `MdbException`:
 
 - `MdbFormatException`: the file is malformed, truncated or corrupt.
 - `MdbUnsupportedException`: an unsupported version or column type.
@@ -137,14 +139,14 @@ dart test -p chrome     # browser
 
 ## Attribution
 
-mdbdart is a port of [mdb-reader](https://github.com/andipaetzold/mdb-reader)
+mdb_reader is a port of [mdb-reader](https://github.com/andipaetzold/mdb-reader)
 (MIT, Copyright (c) 2020 Andi Pätzold), from commit `4e08263`. The test
 databases are copied from mdb-reader. See
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the licence texts.
 
 ## License
 
-mdbdart is licensed under the [GNU Affero General Public License v3.0 only](LICENSE)
+mdb_reader is licensed under the [GNU Affero General Public License v3.0 only](LICENSE)
 (AGPL-3.0-only), with the additional permission in
 [LICENSE-EXCEPTION.md](LICENSE-EXCEPTION.md) for distribution through app
 stores. The parts derived from mdb-reader keep mdb-reader's MIT notice, which

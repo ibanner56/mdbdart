@@ -1,9 +1,9 @@
-// Tests of mdbdart's own API surface. Not ported.
+// Tests of mdb_reader's own API surface. Not ported.
 
 @TestOn('vm')
 library;
 
-import 'package:mdbdart/io.dart';
+import 'package:mdb_reader/io.dart';
 import 'package:test/test.dart';
 
 import 'helpers.dart';

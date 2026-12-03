@@ -3,7 +3,7 @@
 import 'dart:convert';
 import 'dart:typed_data';
 
-import 'package:mdbdart/src/crypto/rc4.dart';
+import 'package:mdb_reader/src/crypto/rc4.dart';
 import 'package:test/test.dart';
 
 void main() {

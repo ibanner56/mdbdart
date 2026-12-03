@@ -2,7 +2,7 @@
 
 import 'dart:typed_data';
 
-import 'package:mdbdart/src/util.dart';
+import 'package:mdb_reader/src/util.dart';
 import 'package:test/test.dart';
 
 Uint8List b(List<int> bytes) => Uint8List.fromList(bytes);

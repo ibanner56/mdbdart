@@ -8,7 +8,7 @@ library;
 import 'dart:convert';
 import 'dart:typed_data';
 
-import 'package:mdbdart/mdbdart.dart';
+import 'package:mdb_reader/mdb_reader.dart';
 import 'package:test/test.dart';
 
 Future<Uint8List> fixture(String path) async {

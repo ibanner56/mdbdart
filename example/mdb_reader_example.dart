@@ -1,14 +1,14 @@
 // Prints every user table of an Access database.
 //
-// Usage: dart run example/mdbdart_example.dart path/to/database.mdb
+// Usage: dart run example/mdb_reader_example.dart path/to/database.mdb
 
 import 'dart:io';
 
-import 'package:mdbdart/io.dart';
+import 'package:mdb_reader/io.dart';
 
 void main(List<String> arguments) {
   if (arguments.length != 1) {
-    stderr.writeln('Usage: dart run example/mdbdart_example.dart <file>');
+    stderr.writeln('Usage: dart run example/mdb_reader_example.dart <file>');
     exitCode = 64;
     return;
   }

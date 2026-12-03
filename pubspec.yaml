@@ -1,4 +1,4 @@
-name: mdbdart
+name: mdb_reader
 description: >-
   A pure-Dart, read-only reader for Microsoft Access databases (.mdb and
   .accdb). A port of the mdb-reader TypeScript library.
