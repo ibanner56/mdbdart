@@ -1,6 +1,6 @@
 # mdb_reader
 
-_Developed in the [`mdbdart`](https://github.com/ibanner56/mdbdart) repository. `mdbdart` is the project's working name, used in its licence documents; the published package is `mdb_reader`._
+_Developed in the [`mdbdart`](https://github.com/ibanner56/mdbdart) repository. `mdbdart` is the project and repository name, used in its licence documents; the published package is `mdb_reader`._
 
 A pure-Dart, read-only reader for Microsoft Access databases (`.mdb` and
 `.accdb`). It needs no Microsoft software, ODBC driver or native code, has no
@@ -8,7 +8,7 @@ runtime dependencies, and its core library does not import `dart:io`, so it
 can be used from Flutter apps and on the web. The tests run on the Dart VM and
 in Chrome.
 
-mdb_reader is a port of [mdb-reader](https://github.com/andipaetzold/mdb-reader)
+mdb_reader is a port of the TypeScript library [mdb-reader](https://github.com/andipaetzold/mdb-reader)
 by Andi Pätzold (MIT). See [Attribution](#attribution).
 
 ## Supported files
@@ -139,7 +139,7 @@ dart test -p chrome     # browser
 
 ## Attribution
 
-mdb_reader is a port of [mdb-reader](https://github.com/andipaetzold/mdb-reader)
+mdb_reader is a port of the TypeScript library [mdb-reader](https://github.com/andipaetzold/mdb-reader)
 (MIT, Copyright (c) 2020 Andi Pätzold), from commit `4e08263`. The test
 databases are copied from mdb-reader. See
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the licence texts.
@@ -151,3 +151,6 @@ mdb_reader is licensed under the [GNU Affero General Public License v3.0 only](L
 [LICENSE-EXCEPTION.md](LICENSE-EXCEPTION.md) for distribution through app
 stores. The parts derived from mdb-reader keep mdb-reader's MIT notice, which
 is in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+The licence documents refer to this package by its project name, `mdbdart`:
+everything they say about mdbdart applies to the `mdb_reader` package.
