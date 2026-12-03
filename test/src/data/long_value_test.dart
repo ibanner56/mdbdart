@@ -3,10 +3,10 @@
 import 'dart:convert';
 import 'dart:typed_data';
 
-import 'package:mdbdart/src/data/memo.dart';
-import 'package:mdbdart/src/data/ole.dart';
-import 'package:mdbdart/src/errors.dart';
-import 'package:mdbdart/src/jet_format/jet_format.dart';
+import 'package:mdb_reader/src/data/memo.dart';
+import 'package:mdb_reader/src/data/ole.dart';
+import 'package:mdb_reader/src/errors.dart';
+import 'package:mdb_reader/src/jet_format/jet_format.dart';
 import 'package:test/test.dart';
 
 Uint8List header(int length, [int pointer = 256]) {

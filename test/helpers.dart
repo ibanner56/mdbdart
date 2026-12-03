@@ -1,4 +1,4 @@
-// Test helpers for mdbdart. Not ported.
+// Test helpers for mdb_reader. Not ported.
 
 import 'dart:io';
 import 'dart:typed_data';

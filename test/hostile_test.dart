@@ -1,4 +1,4 @@
-// Hostile-input tests for mdbdart. Not ported: upstream has no equivalent
+// Hostile-input tests for mdb_reader. Not ported: upstream has no equivalent
 // beyond the cycle tests ported in table_test.dart, longtext_test.dart and
 // ole_test.dart.
 //
@@ -13,13 +13,13 @@ import 'dart:io';
 import 'dart:math';
 import 'dart:typed_data';
 
-import 'package:mdbdart/mdbdart.dart';
-import 'package:mdbdart/src/data/complex/attachment.dart';
-import 'package:mdbdart/src/data/complex/complex.dart';
-import 'package:mdbdart/src/column.dart';
-import 'package:mdbdart/src/database.dart';
-import 'package:mdbdart/src/inflate.dart';
-import 'package:mdbdart/src/usage_map.dart';
+import 'package:mdb_reader/mdb_reader.dart';
+import 'package:mdb_reader/src/data/complex/attachment.dart';
+import 'package:mdb_reader/src/data/complex/complex.dart';
+import 'package:mdb_reader/src/column.dart';
+import 'package:mdb_reader/src/database.dart';
+import 'package:mdb_reader/src/inflate.dart';
+import 'package:mdb_reader/src/usage_map.dart';
 import 'package:test/test.dart';
 
 import 'helpers.dart';

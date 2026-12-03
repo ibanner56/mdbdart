@@ -13,7 +13,7 @@
 /// ```
 ///
 /// This library does not import `dart:io`, so it works on every platform,
-/// including the web. To read a file from disk, see `package:mdbdart/io.dart`.
+/// including the web. To read a file from disk, see `package:mdb_reader/io.dart`.
 library;
 
 export 'src/column.dart' show Column;

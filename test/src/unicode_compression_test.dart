@@ -3,8 +3,8 @@
 import 'dart:convert';
 import 'dart:typed_data';
 
-import 'package:mdbdart/src/jet_format/jet_format.dart';
-import 'package:mdbdart/src/unicode_compression.dart';
+import 'package:mdb_reader/src/jet_format/jet_format.dart';
+import 'package:mdb_reader/src/unicode_compression.dart';
 import 'package:test/test.dart';
 
 const compressionHeader = [0xff, 0xfe];

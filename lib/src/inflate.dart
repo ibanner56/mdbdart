@@ -1,4 +1,4 @@
-// Original code for mdbdart; not ported from mdb-reader. Upstream calls
+// Original code for mdb_reader; not ported from mdb-reader. Upstream calls
 // Node's zlib (or pako in browsers) to inflate compressed attachments. This
 // is a small zlib (RFC 1950) / DEFLATE (RFC 1951) decoder so the library
 // needs no runtime dependencies and no dart:io.

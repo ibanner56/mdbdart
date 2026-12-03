@@ -2,8 +2,8 @@
 
 import 'dart:typed_data';
 
-import 'package:mdbdart/src/data/numeric.dart';
-import 'package:mdbdart/src/errors.dart';
+import 'package:mdb_reader/src/data/numeric.dart';
+import 'package:mdb_reader/src/errors.dart';
 import 'package:test/test.dart';
 
 // http://jabakobob.net/mdbviewer/mdbtools/samples.html

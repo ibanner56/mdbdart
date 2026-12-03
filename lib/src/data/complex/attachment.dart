@@ -9,7 +9,7 @@ import '../../inflate.dart';
 const _rawType = 0;
 const _compressedType = 1;
 
-/// Largest decoded attachment mdbdart inflates, to bound memory on hostile
+/// Largest decoded attachment mdb_reader inflates, to bound memory on hostile
 /// files. Not upstream.
 const maxAttachmentSize = 256 * 1024 * 1024;
 

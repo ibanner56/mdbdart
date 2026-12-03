@@ -1,6 +1,6 @@
 // Ported from mdb-reader (MIT, Copyright (c) 2020 Andi Pätzold), src/array.spec.ts at 4e08263; see THIRD_PARTY_NOTICES.md
 
-import 'package:mdbdart/src/array.dart';
+import 'package:mdb_reader/src/array.dart';
 import 'package:test/test.dart';
 
 void main() {
