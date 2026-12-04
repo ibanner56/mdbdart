@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+- `LICENSE-EXCEPTION.md` now names the published package, `mdb_reader`, as
+  the work that the app-store distribution permission covers. No code changes.
+
 ## 0.1.0
 
 - Initial release: a read-only port of mdb-reader (commit `4e08263`).

@@ -1,6 +1,7 @@
 # mdbdart — Additional Permissions
 
-mdbdart is licensed under the **GNU Affero General Public License, version 3
+mdbdart, published on pub.dev as [`mdb_reader`](https://pub.dev/packages/mdb_reader),
+is licensed under the **GNU Affero General Public License, version 3
 (AGPL-3.0-only)**, the full text of which is in [`LICENSE`](LICENSE). The
 following is an **additional permission** under **Section 7** of that License.
 
